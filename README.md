@@ -21,4 +21,4 @@ See my year on GitHub: [kdotlee-dev's GitHub Wrapped](https://gitshine.com/wrapp
 
 ## Find me
 
-[Website](https://classmate-recognizer.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/knwstkn) · [Email](mailto:kdotlee.dev@gmail.com)
+[Website](https://internship-clearbook.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/knwstkn) · [Email](mailto:kdotlee.dev@gmail.com)
