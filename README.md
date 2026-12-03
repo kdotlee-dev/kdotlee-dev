@@ -1,4 +1,4 @@
-[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Kenneth+Lee+%F0%9F%91%8B;Computer+Engineer+exploring+AI&style=hero)](https://gitshine.com/widgets)
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Kenneth+Lee+%F0%9F%90%80;Computer+Engineer+exploring+AI&style=hero)](https://gitshine.com/widgets)
 
 [![Profile views of kdotlee-dev](https://gitshine.com/views/kdotlee-dev?style=badge)](https://gitshine.com/widgets)
 
@@ -7,11 +7,11 @@
 - 💬 Ask me about classmate-recognizer
 - ⚡ Fun fact: I'm currently a part timer at Y.E.S. Learning Hub (Iloilo City)
 
-## Tech I use
+## Tech
 
-[![Skills](https://gitshine.com/skills?i=python,html,css,javascript,typescript,react,svelte,vue,c%2B%2B)]
+![Skills](https://gitshine.com/skills?i=python,html,css,javascript,typescript,react,svelte,vue,c%2B%2B)
 
-## My GitHub
+## GitHub
 
 [![kdotlee-dev's GitHub stats](https://gitshine.com/card/kdotlee-dev)](https://gitshine.com/stats/kdotlee-dev)
 
@@ -19,7 +19,7 @@
 
 See my year on GitHub: [kdotlee-dev's GitHub Wrapped](https://gitshine.com/wrapped/kdotlee-dev)
 
-## Find me
+## Connections
 
 [![Portfolio](https://img.shields.io/badge/Website-Porfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://internship-clearbook.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-knwstkn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/knwstkn)
