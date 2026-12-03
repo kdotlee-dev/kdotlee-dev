@@ -1,4 +1,4 @@
-[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Kenneth+Lee+%F0%9F%91%8B;computer+engineer+studying+technology+using+artificial+intelligence&style=hero)](https://gitshine.com/widgets)
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Kenneth+Lee+%F0%9F%91%8B;computer+engineer+exploring+AI&style=hero)](https://gitshine.com/widgets)
 
 [![Profile views of kdotlee-dev](https://gitshine.com/views/kdotlee-dev?style=badge)](https://gitshine.com/widgets)
 
