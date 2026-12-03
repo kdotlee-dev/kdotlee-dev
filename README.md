@@ -15,8 +15,6 @@
 
 [![kdotlee-dev's GitHub stats](https://gitshine.com/card/kdotlee-dev)](https://gitshine.com/stats/kdotlee-dev)
 
-[![kdotlee-dev's GitHub stats](https://gitshine.com/card/kdotlee-dev?layout=city)](https://gitshine.com/stats/kdotlee-dev)
-
 [![kdotlee-dev's GitHub badges](https://gitshine.com/badges/kdotlee-dev)](https://gitshine.com/stats/kdotlee-dev#badges)
 
 See my year on GitHub: [kdotlee-dev's GitHub Wrapped](https://gitshine.com/wrapped/kdotlee-dev)
